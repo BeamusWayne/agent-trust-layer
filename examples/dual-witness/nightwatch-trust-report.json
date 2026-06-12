@@ -1,0 +1,40 @@
+{
+  "trust_report_version": "0",
+  "producer": {
+    "name": "nightwatch",
+    "version": "0.5.0"
+  },
+  "subject": {
+    "kind": "session",
+    "id": "alfred-run-2026-06-12T17-04-51-668Z"
+  },
+  "verdict": "pass",
+  "checks": [
+    {
+      "id": "ledger.chain",
+      "verdict": "pass",
+      "detail": "hash chain intact (6 records)"
+    },
+    {
+      "id": "change.declared",
+      "verdict": "pass",
+      "detail": "1 changed file(s), every one backed by a ledger claim"
+    },
+    {
+      "id": "change.in_scope",
+      "verdict": "pass",
+      "detail": "all changes inside the declared scope"
+    },
+    {
+      "id": "claims.consistent",
+      "verdict": "pass",
+      "detail": "1 claimed file(s) consistent with the diff"
+    },
+    {
+      "id": "claims.tests",
+      "verdict": "pass",
+      "detail": "no failing test claims"
+    }
+  ],
+  "generated_at": "2026-06-12T17:04:52.076Z"
+}

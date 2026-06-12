@@ -1,0 +1,30 @@
+{
+  "trust_report_version": "0",
+  "producer": {
+    "name": "alfred",
+    "version": "0.7.0"
+  },
+  "subject": {
+    "kind": "run",
+    "id": "2026-06-12T17-04-51-668Z"
+  },
+  "verdict": "pass",
+  "checks": [
+    {
+      "id": "ledger.chain",
+      "verdict": "pass",
+      "detail": "HMAC hash chain + signed head anchor intact (2 rows)"
+    },
+    {
+      "id": "gate.verify",
+      "verdict": "pass",
+      "detail": "1/1 feature(s) passed the machine verify gate (exit 0)"
+    },
+    {
+      "id": "run.outcome",
+      "verdict": "pass",
+      "detail": "1 passing · 0 blocked · stopped: all_resolved"
+    }
+  ],
+  "generated_at": "2026-06-12T17:04:52.037Z"
+}

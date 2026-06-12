@@ -1,0 +1,2 @@
+{"seq":0,"kind":"feature","ts":1781283891879,"data":{"feature":"demo-add","status":"passing","verifyExit":0,"rubric":2,"gitSha":"38493ec22a4d1bdf60463fdb554e9789dcdb3839"},"prevSig":"0000000000000000000000000000000000000000000000000000000000000000","sig":"c06ca7ac8e7c669632b42f3d9d8aa0609afe75fd20b67766a8bb05a38fb53664"}
+{"seq":1,"kind":"run_end","ts":1781283891880,"data":{"passing":1,"blocked":0,"stopped":"all_resolved"},"prevSig":"c06ca7ac8e7c669632b42f3d9d8aa0609afe75fd20b67766a8bb05a38fb53664","sig":"6ff5a46c84f61dfc974fc75679b5ce25717b50c07a0cd76e4d3bd83670ad460b"}

@@ -1,0 +1,24 @@
+{
+  "hooks": [
+    {
+      "event": "SessionStart",
+      "command": "npx --no-install nightwatch hook"
+    },
+    {
+      "event": "UserPromptSubmit",
+      "command": "npx --no-install nightwatch hook"
+    },
+    {
+      "event": "PostToolUse",
+      "command": "npx --no-install nightwatch hook"
+    },
+    {
+      "event": "Stop",
+      "command": "npx --no-install nightwatch hook"
+    },
+    {
+      "event": "SessionEnd",
+      "command": "npx --no-install nightwatch hook"
+    }
+  ]
+}
